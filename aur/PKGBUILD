@@ -1,7 +1,7 @@
 # Maintainer: Sanidhya Kumar Verma <sanidhyyy@gmail.com>
 pkgname=byd-n16-rgb
 _github_repo='byd-n16-kbd-rgb'
-pkgver=0.1.2
+pkgver=0.1.3
 pkgrel=1
 pkgdesc='Unofficial Linux CLI for BYD N16 keyboard RGB (USB 340e:8002)'
 arch=('any')
